@@ -52,7 +52,7 @@ fn string_from_bytes(
   from : Int32,
   to : Int32,
 ) -> String {
-  let buf = StringBuilder(size_hint=bytes.length())
+  let buf = StringBuilder(capacity=bytes.length())
   for i = from; i < to; i = i + 1 {
     buf.write_char(bytes[i].to_char())
   }
